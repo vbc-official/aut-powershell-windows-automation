@@ -1,0 +1,17 @@
+{
+  "name": "aut-powershell-windows-automation",
+  "displayName": "Cross-Version Windows PowerShell Automation and Scheduled Tasks (Tự động hóa Windows PowerShell đa phiên bản và Task Scheduler)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-powershell-windows-automation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Cross-Version Windows PowerShell Automation and Scheduled Tasks | Tự động hóa Windows PowerShell đa phiên bản và Task Scheduler - Xây dựng script tự động hóa Windows tương thích cả",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-powershell-windows-automation (Tự động hóa Windows PowerShell đa phiên bản và Task Scheduler) to my current task",
+    "Validate inputs and checklist for aut-powershell-windows-automation"
+  ]
+}
